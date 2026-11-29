@@ -1,5 +1,5 @@
 # Detection Engineering Lab
-Projeto independente de estudo e experimentação em **Detection Engineering**, com foco no desenvolvimento, implementação e validação de regras de detecção a partir de comportamentos associados a ameaças cibernéticas. O laboratório explora a relação entre emulação de ameaças, geração de telemetria, análise de eventos e desenvolvimento de mecanismos de detecção, utilizando Elastic Stack e ferramentas de monitoramento de rede.
+Laboratório independente de estudo e experimentação em Detection Engineering, voltado ao desenvolvimento, implementação e validação de regras de detecção baseadas em comportamentos associados a ameaças cibernéticas. O projeto explora o ciclo de detecção na prática, integrando emulação de ameaças, geração e análise de telemetria, investigação de eventos e desenvolvimento de mecanismos de detecção, utilizando Elastic Stack e ferramentas de monitoramento de rede. A implementação foi conduzida por meio de experimentação prática, combinando documentação técnica, materiais de estudo e pesquisas assistidas por IA para apoiar decisões de arquitetura, configuração da infraestrutura, resolução de problemas e aprofundamento técnico.
 
 <img width="1536" height="1024" alt="topology_anonimizada" src="https://github.com/user-attachments/assets/42af8673-3cf5-40e4-97cd-4d3b06d09d89" />
 
