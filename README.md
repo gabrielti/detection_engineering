@@ -69,4 +69,5 @@ Informações de infraestrutura, endereçamento, identificadores e demais detalh
 - [Sysmon Documentation](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon)
 
 ## Licença
-Este projeto está licenciado sob a [MIT License](LICENSE), respeitando os direitos autorais e as licenças dos componentes e materiais de terceiros utilizados como referência.
+Este projeto possui caráter exclusivamente educacional e independente. As arquiteturas, metodologias e cenários apresentados não representam processos internos, infraestrutura ou informações confidenciais de qualquer organização.
+Projeto está licenciado sob a [MIT License](LICENSE), respeitando os direitos autorais e as licenças dos componentes e materiais de terceiros utilizados como referência.
