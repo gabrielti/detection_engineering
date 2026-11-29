@@ -36,7 +36,7 @@ As detecções são desenvolvidas seguindo um fluxo de experimentação e valida
 5. **Detection Validation:** execução dos cenários novamente para verificar se as regras identificam as atividades esperadas.
 6. **Documentation:** registro da lógica de detecção, evidências, limitações e possíveis melhorias.
 
-https://github.com/user-attachments/assets/c7e64e2c-373c-4cf4-b3d2-07b75294399f
+https://github.com/user-attachments/assets/709b39d7-18ec-40a8-acb1-baf71bca4517
 
 ## Estrutura das detecções
 Cada detecção possui documentação técnica, contemplando, conforme aplicável:
