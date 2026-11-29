@@ -1,6 +1,8 @@
 # Detection Engineering Lab
 Projeto independente de estudo e experimentação em **Detection Engineering**, com foco no desenvolvimento, implementação e validação de regras de detecção a partir de comportamentos associados a ameaças cibernéticas. O laboratório explora a relação entre emulação de ameaças, geração de telemetria, análise de eventos e desenvolvimento de mecanismos de detecção, utilizando Elastic Stack e ferramentas de monitoramento de rede.
 
+<img width="1536" height="1024" alt="topology_anonimizada" src="https://github.com/user-attachments/assets/42af8673-3cf5-40e4-97cd-4d3b06d09d89" />
+
 **Projeto independente de estudo • Versão pública anonimizada**
 
 ## Objetivos
@@ -22,8 +24,6 @@ Projeto independente de estudo e experimentação em **Detection Engineering**, 
 | Sysmon | Geração de telemetria de atividades no Windows |
 | Debian | Infraestrutura de monitoramento e suporte ao laboratório |
 | Windows | Ambiente de testes e emulação de atividades |
-
-<img width="1536" height="1024" alt="topology_anonimizada" src="https://github.com/user-attachments/assets/42af8673-3cf5-40e4-97cd-4d3b06d09d89" />
 
 ## Metodologia
 As detecções são desenvolvidas seguindo um fluxo de experimentação e validação:
