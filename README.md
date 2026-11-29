@@ -57,7 +57,6 @@ As implementações não representam, necessariamente, detecções prontas para 
 Informações de infraestrutura, endereçamento, identificadores e demais detalhes sensíveis foram omitidos ou anonimizados na documentação pública.
 
 ## Referências
-
 - [MITRE ATT&CK](https://attack.mitre.org/)
 - [Elastic Security](https://www.elastic.co/security)
 - [Zeek Documentation](https://docs.zeek.org/)
