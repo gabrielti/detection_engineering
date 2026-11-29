@@ -1,6 +1,8 @@
 # Detection Engineering Lab
 Laboratório independente de estudo e experimentação em Detection Engineering, voltado ao desenvolvimento, implementação e validação de regras de detecção baseadas em comportamentos associados a ameaças cibernéticas. O projeto explora o ciclo de detecção na prática, integrando emulação de ameaças, geração e análise de telemetria, investigação de eventos e desenvolvimento de mecanismos de detecção, utilizando Elastic Stack e ferramentas de monitoramento de rede. A implementação foi conduzida por meio de experimentação prática, combinando documentação técnica, materiais de estudo e pesquisas assistidas por IA para apoiar decisões de arquitetura, configuração da infraestrutura, resolução de problemas e aprofundamento técnico.
 
+Video: https://www.youtube.com/watch?v=4VehvSFT-vw&list=PLLziSifWfUEg
+
 <img width="1536" height="1024" alt="topology_anonimizada" src="https://github.com/user-attachments/assets/42af8673-3cf5-40e4-97cd-4d3b06d09d89" />
 
 **Projeto independente de estudo • Versão pública anonimizada**
@@ -33,6 +35,8 @@ As detecções são desenvolvidas seguindo um fluxo de experimentação e valida
 4. **Detection Development:** construção de consultas e regras de detecção com base nos comportamentos observados.
 5. **Detection Validation:** execução dos cenários novamente para verificar se as regras identificam as atividades esperadas.
 6. **Documentation:** registro da lógica de detecção, evidências, limitações e possíveis melhorias.
+
+https://github.com/user-attachments/assets/c7e64e2c-373c-4cf4-b3d2-07b75294399f
 
 ## Estrutura das detecções
 Cada detecção possui documentação técnica, contemplando, conforme aplicável:
