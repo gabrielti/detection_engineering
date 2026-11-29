@@ -23,6 +23,8 @@ Projeto independente de estudo e experimentação em **Detection Engineering**, 
 | Debian | Infraestrutura de monitoramento e suporte ao laboratório |
 | Windows | Ambiente de testes e emulação de atividades |
 
+<img width="1536" height="1024" alt="topology_anonimizada" src="https://github.com/user-attachments/assets/42af8673-3cf5-40e4-97cd-4d3b06d09d89" />
+
 ## Metodologia
 As detecções são desenvolvidas seguindo um fluxo de experimentação e validação:
 1. **Threat Emulation:** reprodução controlada de comportamentos e técnicas associados a ameaças cibernéticas.
